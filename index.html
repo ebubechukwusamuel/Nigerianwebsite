@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naija Flavors | Authentic Nigerian Cuisine</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-icon"></span>
+                <span class="logo-text">Naija<span class="accent">Flavors</span></span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#reservation" class="nav-link">Reservations</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Experience Authentic <span class="accent">Nigerian</span> Cuisine</h1>
+            <p class="hero-subtitle">From sizzling Suya to rich Egusi soup, every dish tells a story of tradition, flavor, and love.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                <a href="#reservation" class="btn btn-secondary">Book a Table</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <section id="highlights" class="highlights">
+        <div class="container">
+            <div class="highlights-grid">
+                <div class="highlight-card">
+                    <div class="highlight-icon"></div>
+                    <h3>Authentic Recipes</h3>
+                    <p>Passed down through generations, our recipes bring the true taste of Nigeria to your plate.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"></div>
+                    <h3>Fresh Ingredients</h3>
+                    <p>We source the finest local spices, fresh produce, and premium meats daily.</p>
+                </div>
+                <div class="highlight-card">
+                    <div class="highlight-icon"></div>
+                    <h3>Warm Ambiance</h3>
+                    <p>Dine in a space inspired by Nigerian art, culture, and hospitality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">A taste of Nigeria, crafted with passion</p>
+            </div>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="soups">Soups & Stews</button>
+                <button class="menu-tab" data-category="rice">Rice Dishes</button>
+                <button class="menu-tab" data-category="grills">Grills & Suya</button>
+                <button class="menu-tab" data-category="sides">Sides & Snacks</button>
+                <button class="menu-tab" data-category="drinks">Drinks</button>
+            </div>
+            <div class="menu-content">
+                <div class="menu-category active" id="soups">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Egusi Soup</h3>
+                                    <span class="menu-item-price">₦4,500</span>
+                                </div>
+                                <p class="menu-item-desc">Rich melon seed soup with assorted meats, stockfish, and fresh vegetables. Served with your choice of swallow.</p>
+                                <span class="menu-item-tag popular">Popular</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Ogbono Soup</h3>
+                                    <span class="menu-item-price">₦4,200</span>
+                                </div>
+                                <p class="menu-item-desc">Draw soup made from wild mango seeds, loaded with goat meat, ponmo, and dried fish.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Efo Riro</h3>
+                                    <span class="menu-item-price">₦4,000</span>
+                                </div>
+                                <p class="menu-item-desc">Yoruba-style spinach stew with locust beans, crayfish, and assorted proteins.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Pepper Soup</h3>
+                                    <span class="menu-item-price">₦3,800</span>
+                                </div>
+                                <p class="menu-item-desc">Spicy, aromatic broth with goat meat or catfish, seasoned with traditional Nigerian spices.</p>
+                                <span class="menu-item-tag spicy">Spicy</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Banga Soup</h3>
+                                    <span class="menu-item-price">₦4,800</span>
+                                </div>
+                                <p class="menu-item-desc">Delta-style palm fruit soup with fresh catfish, periwinkle, and native spices.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Edikang Ikong</h3>
+                                    <span class="menu-item-price">₦5,000</span>
+                                </div>
+                                <p class="menu-item-desc">Premium vegetable soup with waterleaf, ugu, beef, shaki, and assorted seafood.</p>
+                                <span class="menu-item-tag premium">Premium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category" id="rice">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Jollof Rice</h3>
+                                    <span class="menu-item-price">₦3,500</span>
+                                </div>
+                                <p class="menu-item-desc">Nigeria's iconic party jollof with smoky tomato stew, served with fried plantain and chicken.</p>
+                                <span class="menu-item-tag popular">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Fried Rice</h3>
+                                    <span class="menu-item-price">₦3,500</span>
+                                </div>
+                                <p class="menu-item-desc">Nigerian-style fried rice with mixed vegetables, liver, and prawns.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Coconut Rice</h3>
+                                    <span class="menu-item-price">₦3,200</span>
+                                </div>
+                                <p class="menu-item-desc">Fragrant rice cooked in coconut milk with a hint of thyme and curry.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Native Jollof</h3>
+                                    <span class="menu-item-price">₦4,000</span>
+                                </div>
+                                <p class="menu-item-desc">Traditional firewood-cooked jollof with authentic smoky flavor and goat meat pepper sauce.</p>
+                                <span class="menu-item-tag popular">Popular</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category" id="grills">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Suya Platter</h3>
+                                    <span class="menu-item-price">₦4,500</span>
+                                </div>
+                                <p class="menu-item-desc">Spicy grilled beef skewers with yaji spice, onions, tomatoes, and cabbage.</p>
+                                <span class="menu-item-tag popular">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Grilled Tilapia</h3>
+                                    <span class="menu-item-price">₦5,500</span>
+                                </div>
+                                <p class="menu-item-desc">Whole grilled fish with spicy pepper sauce, plantain, and coleslaw.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Asun (Spicy Grilled Goat)</h3>
+                                    <span class="menu-item-price">₦5,000</span>
+                                </div>
+                                <p class="menu-item-desc">Smoky grilled goat meat tossed in hot pepper and onions.</p>
+                                <span class="menu-item-tag spicy">Spicy</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Chicken Suya</h3>
+                                    <span class="menu-item-price">₦4,000</span>
+                                </div>
+                                <p class="menu-item-desc">Tender chicken pieces seasoned with suya spice and flame-grilled to perfection.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category" id="sides">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Pounded Yam</h3>
+                                    <span class="menu-item-price">₦1,500</span>
+                                </div>
+                                <p class="menu-item-desc">Smooth, stretchy yam flour dough - the perfect companion for any soup.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Fried Plantain (Dodo)</h3>
+                                    <span class="menu-item-price">₦1,000</span>
+                                </div>
+                                <p class="menu-item-desc">Golden sweet plantain slices, perfectly fried.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Puff Puff</h3>
+                                    <span class="menu-item-price">₦800</span>
+                                </div>
+                                <p class="menu-item-desc">Fluffy, deep-fried dough balls - Nigeria's favorite snack.</p>
+                                <span class="menu-item-tag popular">Popular</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Sausage Roll & Meat pie</h3>
+                                    <span class="menu-item-price">₦1,200</span>
+                                </div>
+                                <p class="menu-item-desc">Classic Nigerian pastries with savory fillings.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="menu-category" id="drinks">
+                    <div class="menu-grid">
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Chapman</h3>
+                                    <span class="menu-item-price">₦1,500</span>
+                                </div>
+                                <p class="menu-item-desc">Nigeria's signature cocktail mocktail with Fanta, Sprite, grenadine, and cucumber.</p>
+                                <span class="menu-item-tag popular">Signature</span>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Zobo Drink</h3>
+                                    <span class="menu-item-price">₦1,000</span>
+                                </div>
+                                <p class="menu-item-desc">Chilled hibiscus flower drink with ginger, cloves, and pineapple.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Kunu</h3>
+                                    <span class="menu-item-price">₦800</span>
+                                </div>
+                                <p class="menu-item-desc">Traditional millet-based drink with a hint of spices.</p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-image"></div>
+                            <div class="menu-item-content">
+                                <div class="menu-item-header">
+                                    <h3>Fresh Palm Wine</h3>
+                                    <span class="menu-item-price">₦2,000</span>
+                                </div>
+                                <p class="menu-item-desc">Sweet, naturally fermented palm wine served chilled. Subject to availability.</p>
+                                <span class="menu-item-tag premium">Premium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-images">
+                    <div class="about-image-main"></div>
+                    <div class="about-image-secondary"></div>
+                </div>
+                <div class="about-content">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="about-text">Founded in 2015, Naija Flavors was born from a deep love for Nigerian cuisine and a desire to share the rich culinary heritage of Nigeria with the world.</p>
+                    <p class="about-text">Our head chef, <strong>Amaka Okafor</strong>, grew up in Lagos learning the art of Nigerian cooking from her grandmother. Every dish on our menu carries the warmth of home and the bold flavors that make Nigerian food unforgettable.</p>
+                    <p class="about-text">From our signature Jollof Rice to our aromatic Pepper Soup, we use only the freshest ingredients and traditional cooking methods to bring you an authentic Nigerian dining experience.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">9+</span>
+                            <span class="stat-label">Years of Excellence</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Unique Dishes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservation" class="reservation">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Book a Table</h2>
+                <p class="section-subtitle">Reserve your spot for an unforgettable dining experience</p>
+            </div>
+            <form class="reservation-form" id="reservation-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="res-name">Full Name</label>
+                        <input type="text" id="res-name" name="name" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="res-email">Email</label>
+                        <input type="email" id="res-email" name="email" required placeholder="your@email.com">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="res-phone">Phone Number</label>
+                        <input type="tel" id="res-phone" name="phone" required placeholder="+234 800 000 0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="res-guests">Number of Guests</label>
+                        <select id="res-guests" name="guests" required>
+                            <option value="">Select guests</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6 People</option>
+                            <option value="7">7+ People (Private Dining)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="res-date">Date</label>
+                        <input type="date" id="res-date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="res-time">Time</label>
+                        <select id="res-time" name="time" required>
+                            <option value="">Select time</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="12:00">12:00 PM</option>
+                            <option value="13:00">1:00 PM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="17:00">5:00 PM</option>
+                            <option value="18:00">6:00 PM</option>
+                            <option value="19:00">7:00 PM</option>
+                            <option value="20:00">8:00 PM</option>
+                            <option value="21:00">9:00 PM</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="res-message">Special Requests (Optional)</label>
+                    <textarea id="res-message" name="message" rows="4" placeholder="Birthday celebration, dietary requirements, seating preferences..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Reserve Now</button>
+            </form>
+            <div class="form-success" id="form-success">
+                <div class="success-icon"></div>
+                <h3>Reservation Confirmed!</h3>
+                <p>We've sent a confirmation to your email. We look forward to serving you!</p>
+                <button class="btn btn-primary" id="new-reservation">Make Another Reservation</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get in Touch</h2>
+                <p class="section-subtitle">We'd love to hear from you</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon"></div>
+                        <h3>Location</h3>
+                        <p>42 Admiralty Way,<br>Lekki Phase 1, Lagos, Nigeria</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"></div>
+                        <h3>Opening Hours</h3>
+                        <p>Mon - Fri: 11:00 AM - 10:00 PM<br>Sat - Sun: 10:00 AM - 11:00 PM</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"></div>
+                        <h3>Contact</h3>
+                        <p>Phone: +234 801 234 5678<br>Email: hello@naijaflavors.com</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                        <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                        <a href="#" class="social-link" aria-label="Twitter">TW</a>
+                        <a href="#" class="social-link" aria-label="TikTok">TT</a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <p>42 Admiralty Way, Lekki Phase 1, Lagos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">Naija<span class="accent">Flavors</span></span>
+                    <p>Bringing the authentic taste of Nigeria to your table since 2015.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#reservation">Reservations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe for exclusive offers and updates.</p>
+                    <form class="newsletter-form" id="newsletter-form">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naija Flavors. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
